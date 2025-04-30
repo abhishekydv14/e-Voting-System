@@ -77,8 +77,7 @@ MSVC, GCC and Clang, etc. supporting **C++17 standard or above**.
 
 Run:
 
-```shell
-https://github.com/himanshukumar8/e-Voting-System.git
-```
 
 
+
+# e-Voting-System
